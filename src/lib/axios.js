@@ -4,13 +4,6 @@ const api = axios.create({
   baseURL: "https://eventsphere-server-mfdb.onrender.com",
 });
 
-// api.interceptors.request.use((config) => {
-//     const token = localStorage.getItem('authToken');
-//     if (token) {
-//         config.headers.Authorization = `Bearer ${token}`;
-//     }
-//     return config;
-// });
 api.interceptors.request.use(
   (req) => {
     req.headers.token = "secret-token"
@@ -21,7 +14,7 @@ api.interceptors.request.use(
 
 api.interceptors.response.use(
   (response) => {
-    return response.data.data;
+    return response.data;
   },
   (err) => {},
 );

@@ -1,11 +1,10 @@
 import Skeleton from "@/components/common/Skeleton";
-import EventCard from "@/components/events/EventCard";
-import EventFilterBar from "@/components/events/EventFilterBar";
+import EventCard from "@/components/events/EventCard";  
+import { EventFilterBar } from "@/components/events/EventFilterBar";
+import { useEventFilters } from "@/hooks/useEventFilters";
 import api from "@/lib/axios";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useInView } from "react-intersection-observer";
-import { useSelector } from "react-redux";
-
 export default function ExplorePage() {
   const [events, setEvents] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
@@ -16,19 +15,25 @@ export default function ExplorePage() {
     hasMore: false,
   });
 
-  const filters = useSelector((state) => state.filters);
-  console.log(filters);
+  const activeRequestId = useRef(0);
+  const { filters, apiQueryString } = useEventFilters();
 
   async function fetchEvents(page = 1, append = false) {
+    const thisRequestId = ++activeRequestId.current;
     if (page === 1) {
       setIsLoading(true);
     } else {
       setIsLoadingMore(true);
     }
+
+    let str = `${apiQueryString()}&page=${page}`;
+
     try {
-      const { data: events, pagination } = await api.get(
-        `/api/events?page=${page}&format=${filters.format}`,
-      );
+      const { data: events, pagination } = await api.get(`/api/events?${str}`);
+
+      if (thisRequestId !== activeRequestId.current) {
+        return;
+      }
 
       if (append) {
         setEvents((prev) => [...prev, ...events]);
@@ -45,7 +50,7 @@ export default function ExplorePage() {
 
   useEffect(() => {
     fetchEvents(1, false);
-  }, [filters.format]);
+  }, [filters]);
 
   const { ref: observerRef, inView } = useInView({
     threshold: 0.5,

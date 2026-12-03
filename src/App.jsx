@@ -27,6 +27,8 @@ function App() {
           <Route path="/events/:slug" element={<EventDetailsPage />} />
           <Route path="/favorites" element={<FavoritesPage />} />
           <Route path="/explore" element={<ExplorePage />} />
+          {/* <Route path="/profile" element={<ProfilePage />} /> */}
+          {/* <Route path="/Dashboard" element={<DashboardPage />} /> */}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </div>

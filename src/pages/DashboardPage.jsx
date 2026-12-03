@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 
 export default function DashboardPage() {
   return (
@@ -185,35 +185,35 @@ export default function DashboardPage() {
               <div className="flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#E65100]" />
-                  <span className="text-stone-700 truncate max-w -[130px]">Technology & AI</span>
+                  <span className="text-stone-700 truncate max-w-32.5">Technology & AI</span>
                 </div>
                 <span className="font-semibold text-stone-900">38%</span>
               </div>
               <div className="flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#1E88E5]" />
-                  <span className="text-stone-700 truncate max-w -[130px]">Live Music</span>
+                  <span className="text-stone-700 truncate max-w-32.5">Live Music</span>
                 </div>
                 <span className="font-semibold text-stone-900">24%</span>
               </div>
               <div className="flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#43A047]" />
-                  <span className="text-stone-700 truncate max-w -[130px]">Startups & VC</span>
+                  <span className="text-stone-700 truncate max-w-32.5">Startups & VC</span>
                 </div>
                 <span className="font-semibold text-stone-900">18%</span>
               </div>
               <div className="flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#8E24AA]" />
-                  <span className="text-stone-700 truncate max-w -[130px]">Fitness & Sports</span>
+                  <span className="text-stone-700 truncate max-w-32.5">Fitness & Sports</span>
                 </div>
                 <span className="font-semibold text-stone-900">12%</span>
               </div>
               <div className="flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2">
                   <span className="w-2.5 h-2.5 rounded-full bg-[#D81B60]" />
-                  <span className="text-stone-700 truncate max-w- [130px]">Arts & Culture</span>
+                  <span className="text-stone-700 truncate max-w-32.5">Arts & Culture</span>
                 </div>
                 <span className="font-semibold text-stone-900">8%</span>
               </div>

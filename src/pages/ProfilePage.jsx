@@ -1,5 +1,6 @@
-import { Link } from 'react-router';
-import{sparkle,sparkle2,sparkle3}from'../assets/sparkle';
+import { Sparkle, SparkleIcon, Sparkles } from "lucide-react";
+import { Link } from "react-router";
+
 export default function ProfilePage() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10 pb-28">
@@ -7,9 +8,10 @@ export default function ProfilePage() {
       <section className="relative bg-white rounded-3xl border border-[#EBE8DF] overflow-hidden shadow-subtle">
         {/* Decorative Editorial Banner */}
         <div className="h-44 sm:h-52 bg-linear-to-r from-stone-900 via-[#262522] to-[#E65100]/90 relative overflow-hidden">
+          <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#FAF9F5_1px,transparent_1px)] bg-size-[16px_16px]" />
           <div className="absolute top-4 right-4 flex items-center gap-2">
             <span className="px-3 py-1 rounded-full bg-white/10 backdrop-blur-md text-white text-[11px] font-medium border border-white/15 flex items-center gap-1.5">
-              <span>✨</span> Verified EventSphere Dossier
+              <Sparkles className="w-3.5 h-3.5" /> Verified EventSphere Dossier
             </span>
           </div>
         </div>
@@ -75,7 +77,9 @@ export default function ProfilePage() {
           {/* Bio Section */}
           <div className="mt-6 pt-6 border-t border-[#F2EFE8] max-w-3xl">
             <p className="text-sm text-stone-700 leading-relaxed font-normal">
-              Cultural patron, tech visionary, and community builder collaborating on forward-thinking gatherings and open-source frontend initiatives across South Asia.
+              Cultural patron, tech visionary, and community builder
+              collaborating on forward-thinking gatherings and open-source
+              frontend initiatives across South Asia.
             </p>
 
             <div className="mt-4 flex items-center gap-6 text-xs text-stone-500 flex-wrap">
@@ -105,7 +109,9 @@ export default function ProfilePage() {
           </div>
           <div>
             <p className="text-2xl font-extrabold text-[#111]">3</p>
-            <p className="text-xs text-stone-500 font-medium">Gatherings Hosted</p>
+            <p className="text-xs text-stone-500 font-medium">
+              Gatherings Hosted
+            </p>
           </div>
         </div>
 
@@ -115,7 +121,9 @@ export default function ProfilePage() {
           </div>
           <div>
             <p className="text-2xl font-extrabold text-[#111]">3</p>
-            <p className="text-xs text-stone-500 font-medium">Saved Bookmarks</p>
+            <p className="text-xs text-stone-500 font-medium">
+              Saved Bookmarks
+            </p>
           </div>
         </div>
 
@@ -135,7 +143,9 @@ export default function ProfilePage() {
           </div>
           <div>
             <p className="text-2xl font-extrabold text-[#111]">100%</p>
-            <p className="text-xs text-stone-500 font-medium">Verified Profile</p>
+            <p className="text-xs text-stone-500 font-medium">
+              Verified Profile
+            </p>
           </div>
         </div>
       </section>
@@ -247,7 +257,9 @@ export default function ProfilePage() {
                     <span>📅</span>
                     <span>Sat, Nov 15, 2026</span>
                     <span className="text-stone-300 font-normal">•</span>
-                    <span className="text-stone-500 font-normal truncate">Bengaluru</span>
+                    <span className="text-stone-500 font-normal truncate">
+                      Bengaluru
+                    </span>
                   </div>
                   <h3 className="font-bold text-base text-[#111] leading-snug line-clamp-2 group-hover:text-[#E65100] transition-colors">
                     Next-Gen React & Server Components Summit
@@ -256,7 +268,9 @@ export default function ProfilePage() {
               </div>
 
               <div className="px-4 pb-4 pt-3 border-t border-[#F2EFE8] flex items-center justify-between text-xs mt-1">
-                <span className="capitalize text-stone-500 font-medium">In-Person</span>
+                <span className="capitalize text-stone-500 font-medium">
+                  In-Person
+                </span>
                 <span className="text-sm font-bold text-stone-900">₹1,499</span>
               </div>
             </Link>
@@ -291,7 +305,9 @@ export default function ProfilePage() {
                     <span>📅</span>
                     <span>Fri, Nov 22, 2026</span>
                     <span className="text-stone-300 font-normal">•</span>
-                    <span className="text-stone-500 font-normal truncate">Mumbai</span>
+                    <span className="text-stone-500 font-normal truncate">
+                      Mumbai
+                    </span>
                   </div>
                   <h3 className="font-bold text-base text-[#111] leading-snug line-clamp-2 group-hover:text-[#E65100] transition-colors">
                     Acoustic Sunset Indie Showcase
@@ -300,7 +316,9 @@ export default function ProfilePage() {
               </div>
 
               <div className="px-4 pb-4 pt-3 border-t border-[#F2EFE8] flex items-center justify-between text-xs mt-1">
-                <span className="capitalize text-stone-500 font-medium">In-Person</span>
+                <span className="capitalize text-stone-500 font-medium">
+                  In-Person
+                </span>
                 <span className="text-sm font-bold text-stone-900">₹799</span>
               </div>
             </Link>
@@ -335,7 +353,9 @@ export default function ProfilePage() {
                     <span>📅</span>
                     <span>Sat, Dec 05, 2026</span>
                     <span className="text-stone-300 font-normal">•</span>
-                    <span className="text-stone-500 font-normal truncate">Delhi NCR</span>
+                    <span className="text-stone-500 font-normal truncate">
+                      Delhi NCR
+                    </span>
                   </div>
                   <h3 className="font-bold text-base text-[#111] leading-snug line-clamp-2 group-hover:text-[#E65100] transition-colors">
                     Founders & Angel Pitch Conclave
@@ -344,7 +364,9 @@ export default function ProfilePage() {
               </div>
 
               <div className="px-4 pb-4 pt-3 border-t border-[#F2EFE8] flex items-center justify-between text-xs mt-1">
-                <span className="capitalize text-stone-500 font-medium">Hybrid</span>
+                <span className="capitalize text-stone-500 font-medium">
+                  Hybrid
+                </span>
                 <span className="text-sm font-bold text-stone-900">Free</span>
               </div>
             </Link>
